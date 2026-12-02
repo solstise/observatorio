@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-01T10:29:25",
+  "generated_at": "2026-12-01T23:18:41",
   "sensor": "CBERS-4A WPM",
   "resolucion_pan_m": 2,
   "resolucion_ms_m": 8,
   "resolucion_pansharpen_m": 2,
-  "fecha_imagen": "2026-09-20",
+  "fecha_imagen": "2026-11-21",
   "path": "213",
   "row": "148",
-  "scene_id": "CBERS_4A_WPM_20260920_213_148_L4",
+  "scene_id": "CBERS_4A_WPM_20261121_213_148_L4",
   "n_poligonos_cubiertos": 63,
   "cloud_cover_pct": null,
   "cobertura_bbox_pct": 100.0,
@@ -15,18 +15,18 @@
   "algoritmo_pansharpen": "Brovey",
   "version_script": "0.1.0",
   "pansharpen_stats": {
-    "red_p2": 95.80767822265625,
-    "red_p98": 497.0274353027344,
-    "green_p2": 113.84485626220703,
-    "green_p98": 353.091552734375,
-    "blue_p2": 145.48712158203125,
-    "blue_p98": 373.75634765625,
+    "red_p2": 211.6820831298828,
+    "red_p98": 3069.0,
+    "green_p2": 239.3289031982422,
+    "green_p98": 1489.7308349609375,
+    "blue_p2": 323.6738586425781,
+    "blue_p98": 1086.274169921875,
     "dimensiones": [
       12458,
       11738
     ],
     "resolucion_m": 2,
-    "elapsed_s": 34.07686114311218
+    "elapsed_s": 25.068869829177856
   },
-  "recortes_actualizados_en": "2026-11-01T10:29:26"
+  "recortes_actualizados_en": "2026-12-01T23:19:54"
 }
