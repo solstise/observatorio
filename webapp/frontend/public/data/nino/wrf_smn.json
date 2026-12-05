@@ -1,65 +1,25 @@
 {
-  "generated_at": "2026-12-05T15:12:50+00:00",
+  "generated_at": "2026-12-05T23:50:00+00:00",
   "fuente": "SMN, modelo WRF determinístico 4 km (datos abiertos en AWS)",
   "fuente_url": "https://registry.opendata.aws/smn-ar-wrf-dataset/",
   "radio_km": 12,
   "estado": "disponible",
-  "corrida": "2026-12-05T12:00:00+00:00",
+  "corrida": "2026-12-05T18:00:00+00:00",
   "horas": [
     {
-      "time": "2026-12-05T13:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2026-12-05T14:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2026-12-05T15:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2026-12-05T16:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2026-12-05T17:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2026-12-05T18:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.1
-    },
-    {
-      "time": "2026-12-05T19:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.3
-    },
-    {
-      "time": "2026-12-05T20:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
       "time": "2026-12-05T21:00:00-03:00",
-      "centro": 0.1,
-      "max_zona": 16.8
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-05T22:00:00-03:00",
-      "centro": 0.7,
-      "max_zona": 3.8
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-05T23:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.6
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-06T00:00:00-03:00",
@@ -84,17 +44,17 @@
     {
       "time": "2026-12-06T04:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 1.4
     },
     {
       "time": "2026-12-06T05:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
+      "centro": 0.1,
+      "max_zona": 0.3
     },
     {
       "time": "2026-12-06T06:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.3
     },
     {
       "time": "2026-12-06T07:00:00-03:00",
@@ -109,12 +69,12 @@
     {
       "time": "2026-12-06T09:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.1
     },
     {
       "time": "2026-12-06T10:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 1.9
     },
     {
       "time": "2026-12-06T11:00:00-03:00",
@@ -129,47 +89,47 @@
     {
       "time": "2026-12-06T13:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.1
-    },
-    {
-      "time": "2026-12-06T14:00:00-03:00",
-      "centro": 0.1,
       "max_zona": 1.1
     },
     {
+      "time": "2026-12-06T14:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 9.1
+    },
+    {
       "time": "2026-12-06T15:00:00-03:00",
-      "centro": 1.5,
-      "max_zona": 3.2
+      "centro": 0.0,
+      "max_zona": 0.7
     },
     {
       "time": "2026-12-06T16:00:00-03:00",
-      "centro": 0.2,
-      "max_zona": 3.8
+      "centro": 0.0,
+      "max_zona": 3.4
     },
     {
       "time": "2026-12-06T17:00:00-03:00",
-      "centro": 0.4,
-      "max_zona": 2.3
+      "centro": 0.0,
+      "max_zona": 0.5
     },
     {
       "time": "2026-12-06T18:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 13.6
+      "max_zona": 7.6
     },
     {
       "time": "2026-12-06T19:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 3.7
+      "max_zona": 11.8
     },
     {
       "time": "2026-12-06T20:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 1.4
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-06T21:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.9
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-06T22:00:00-03:00",
@@ -179,7 +139,7 @@
     {
       "time": "2026-12-06T23:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.1
     },
     {
       "time": "2026-12-07T00:00:00-03:00",
@@ -239,17 +199,17 @@
     {
       "time": "2026-12-07T11:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.3
+      "max_zona": 0.1
     },
     {
       "time": "2026-12-07T12:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 1.0
+      "max_zona": 0.2
     },
     {
       "time": "2026-12-07T13:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.9
+      "centro": 0.2,
+      "max_zona": 0.2
     },
     {
       "time": "2026-12-07T14:00:00-03:00",
@@ -258,18 +218,18 @@
     },
     {
       "time": "2026-12-07T15:00:00-03:00",
-      "centro": 1.7,
-      "max_zona": 2.5
+      "centro": 0.0,
+      "max_zona": 0.1
     },
     {
       "time": "2026-12-07T16:00:00-03:00",
-      "centro": 0.1,
-      "max_zona": 1.9
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-07T17:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.3
+      "max_zona": 0.0
     },
     {
       "time": "2026-12-07T18:00:00-03:00",
@@ -350,37 +310,67 @@
       "time": "2026-12-08T09:00:00-03:00",
       "centro": 0.0,
       "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T10:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T11:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T12:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T13:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T14:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2026-12-08T15:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
     }
   ],
   "dias": [
     {
       "fecha": "2026-12-05",
-      "horas": 12,
-      "centro": 0.8,
-      "max_zona": 20.0
+      "horas": 4,
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "fecha": "2026-12-06",
       "horas": 24,
-      "centro": 2.2,
-      "max_zona": 13.7
+      "centro": 0.2,
+      "max_zona": 14.0
     },
     {
       "fecha": "2026-12-07",
       "horas": 24,
-      "centro": 1.8,
-      "max_zona": 2.7
+      "centro": 0.2,
+      "max_zona": 0.5
     },
     {
       "fecha": "2026-12-08",
-      "horas": 9,
+      "horas": 15,
       "centro": 0.0,
       "max_zona": 0.1
     }
   ],
-  "max_1h_centro": 1.7,
-  "max_1h_zona": 16.8,
-  "max_24h_centro": 3.0,
+  "max_1h_centro": 0.2,
+  "max_1h_zona": 11.8,
+  "max_24h_centro": 0.2,
   "punto": [
     -27.38409423828125,
     -55.908599853515625
