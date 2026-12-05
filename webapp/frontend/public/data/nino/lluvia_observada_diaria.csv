@@ -9804,4 +9804,5 @@ fecha,mm,control,tormenta,granizo,reportes,fuente
 2026-12-02,32.0,ok,True,False,24,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"
 2026-12-03,0.0,ok,False,False,24,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"
 2026-12-04,0.0,ok,False,False,24,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"
-2026-12-05,,sin_total,False,False,17,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"
+2026-12-05,0.0,ok,False,False,24,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"
+2026-12-06,,sin_total,False,False,3,"SMN, estación Posadas Aero (SYNOP 87178 vía Ogimet)"

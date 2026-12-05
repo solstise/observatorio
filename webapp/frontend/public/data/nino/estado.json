@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T05:56:52+00:00",
+  "generated_at": "2026-12-05T15:12:37+00:00",
   "lluvia": {
-    "lluvia_max_1h": 2.1,
-    "lluvia_max_1h_p90": 4.54,
-    "lluvia_max_3h": 4.6,
-    "lluvia_max_3h_p90": 10.55,
-    "lluvia_24h": 9.5,
-    "lluvia_24h_p90": 24.64,
-    "lluvia_48h": 9.87,
-    "lluvia_48h_p90": 25.04,
+    "lluvia_max_1h": 1.9,
+    "lluvia_max_1h_p90": 4.0,
+    "lluvia_max_3h": 4.8,
+    "lluvia_max_3h_p90": 10.0,
+    "lluvia_24h": 9.4,
+    "lluvia_24h_p90": 19.7,
+    "lluvia_48h": 9.99,
+    "lluvia_48h_p90": 20.13,
     "nivel": "sin_umbral",
     "probabilidades": {
-      "atencion": 2.2,
-      "alto": 1.1,
+      "atencion": 1.1,
+      "alto": 0.0,
       "muy_alto": 0.0
     },
-    "n_miembros": 93,
+    "n_miembros": 91,
     "tormenta": {
-      "prob_tormenta": 2.2,
+      "prob_tormenta": 1.1,
       "n_miembros_tormenta": 93,
       "prob_rafagas": 0.0,
       "n_miembros_rafagas": 31,
@@ -26,13 +26,13 @@
     "dias": [
       {
         "fecha": "2026-12-05",
-        "horas": 22,
-        "desde": "2026-12-05T02:00:00-03:00",
+        "horas": 12,
+        "desde": "2026-12-05T12:00:00-03:00",
         "hasta": "2026-12-06T00:00:00-03:00",
         "p10": 0.0,
-        "p50": 1.1,
-        "p90": 7.4,
-        "max_1h": 0.4,
+        "p50": 0.7,
+        "p90": 7.2,
+        "max_1h": 0.3,
         "prob_lluvioso": 1.1,
         "prob_atencion": 0.0,
         "prob_tormenta": 1.1,
@@ -43,12 +43,12 @@
         "horas": 24,
         "desde": "2026-12-06T00:00:00-03:00",
         "hasta": "2026-12-07T00:00:00-03:00",
-        "p10": 0.5,
-        "p50": 8.3,
-        "p90": 19.0,
-        "max_1h": 2.0,
-        "prob_lluvioso": 7.5,
-        "prob_atencion": 2.2,
+        "p10": 1.1,
+        "p50": 8.0,
+        "p90": 15.8,
+        "max_1h": 1.6,
+        "prob_lluvioso": 4.4,
+        "prob_atencion": 0.0,
         "prob_tormenta": 0.0,
         "prob_rafagas": 0.0
       },
@@ -63,314 +63,244 @@
         "max_1h": 0.0,
         "prob_lluvioso": 0.0,
         "prob_atencion": 0.0,
-        "prob_tormenta": 1.1,
+        "prob_tormenta": 0.0,
         "prob_rafagas": 0.0
       },
       {
         "fecha": "2026-12-08",
-        "horas": 2,
+        "horas": 12,
         "desde": "2026-12-08T00:00:00-03:00",
-        "hasta": "2026-12-08T02:00:00-03:00",
+        "hasta": "2026-12-08T12:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.0,
+        "p90": 2.5,
         "max_1h": 0.0,
-        "prob_lluvioso": 0.0,
+        "prob_lluvioso": 1.1,
         "prob_atencion": 0.0,
         "prob_tormenta": 0.0,
         "prob_rafagas": 0.0
       }
     ],
     "dia_lluvioso_mm": 20,
-    "ventana_inicio": "2026-12-06T06:00:00-03:00",
-    "ventana_fin": "2026-12-06T07:00:00-03:00",
+    "ventana_inicio": "2026-12-06T09:00:00-03:00",
+    "ventana_fin": "2026-12-06T10:00:00-03:00",
     "horas": [
-      {
-        "time": "2026-12-05T03:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T04:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T05:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T06:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T07:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T08:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T09:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
-      },
-      {
-        "time": "2026-12-05T10:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.01
-      },
-      {
-        "time": "2026-12-05T11:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.01
-      },
-      {
-        "time": "2026-12-05T12:00:00-03:00",
-        "p10": 0.0,
-        "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.01
-      },
       {
         "time": "2026-12-05T13:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.46,
-        "media": 0.12
+        "p90": 0.1,
+        "media": 0.03
       },
       {
         "time": "2026-12-05T14:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.46,
-        "media": 0.12
+        "p90": 0.13,
+        "media": 0.04
       },
       {
         "time": "2026-12-05T15:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.66,
-        "media": 0.15
+        "p90": 0.17,
+        "media": 0.06
       },
       {
         "time": "2026-12-05T16:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.1,
+        "p50": 0.0,
         "p90": 0.93,
-        "media": 0.34
+        "media": 0.28
       },
       {
         "time": "2026-12-05T17:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.03,
+        "p50": 0.0,
         "p90": 0.93,
-        "media": 0.35
+        "media": 0.29
       },
       {
         "time": "2026-12-05T18:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.92,
-        "media": 0.32
+        "p90": 0.83,
+        "media": 0.26
       },
       {
         "time": "2026-12-05T19:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.59,
-        "media": 0.21
+        "p90": 0.8,
+        "media": 0.26
       },
       {
         "time": "2026-12-05T20:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.54,
-        "media": 0.19
+        "p90": 0.77,
+        "media": 0.24
       },
       {
         "time": "2026-12-05T21:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.39,
-        "media": 0.16
+        "p90": 0.6,
+        "media": 0.2
       },
       {
         "time": "2026-12-05T22:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.69,
-        "media": 0.2
+        "p90": 0.73,
+        "media": 0.29
       },
       {
         "time": "2026-12-05T23:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.69,
-        "media": 0.2
+        "p90": 0.73,
+        "media": 0.29
       },
       {
         "time": "2026-12-06T00:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.81,
-        "media": 0.24
+        "p90": 0.8,
+        "media": 0.33
       },
       {
         "time": "2026-12-06T01:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 1.16,
-        "media": 0.4
+        "p90": 0.6,
+        "media": 0.23
       },
       {
         "time": "2026-12-06T02:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 1.44,
-        "media": 0.47
+        "p90": 0.8,
+        "media": 0.31
       },
       {
         "time": "2026-12-06T03:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.07,
-        "p90": 1.68,
-        "media": 0.51
+        "p50": 0.0,
+        "p90": 1.0,
+        "media": 0.35
       },
       {
         "time": "2026-12-06T04:00:00-03:00",
         "p10": 0.0,
         "p50": 0.07,
-        "p90": 1.42,
-        "media": 0.63
+        "p90": 0.8,
+        "media": 0.3
       },
       {
         "time": "2026-12-06T05:00:00-03:00",
         "p10": 0.0,
         "p50": 0.07,
-        "p90": 1.68,
-        "media": 0.67
+        "p90": 1.3,
+        "media": 0.34
       },
       {
         "time": "2026-12-06T06:00:00-03:00",
         "p10": 0.0,
         "p50": 0.1,
-        "p90": 2.24,
-        "media": 0.79
+        "p90": 1.2,
+        "media": 0.46
       },
       {
         "time": "2026-12-06T07:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.2,
-        "p90": 2.38,
-        "media": 0.99
+        "p50": 0.3,
+        "p90": 1.7,
+        "media": 0.65
       },
       {
         "time": "2026-12-06T08:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.2,
-        "p90": 2.42,
-        "media": 0.96
+        "p50": 0.23,
+        "p90": 1.8,
+        "media": 0.62
       },
       {
         "time": "2026-12-06T09:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.2,
-        "p90": 2.4,
-        "media": 0.97
+        "p50": 0.3,
+        "p90": 1.6,
+        "media": 0.63
       },
       {
         "time": "2026-12-06T10:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.23,
-        "p90": 2.08,
-        "media": 0.73
+        "p50": 0.57,
+        "p90": 2.3,
+        "media": 0.87
       },
       {
         "time": "2026-12-06T11:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.2,
-        "p90": 1.7,
-        "media": 0.72
+        "p50": 0.4,
+        "p90": 2.0,
+        "media": 0.87
       },
       {
         "time": "2026-12-06T12:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.13,
-        "p90": 1.74,
-        "media": 0.6
+        "p50": 0.33,
+        "p90": 2.1,
+        "media": 0.75
       },
       {
         "time": "2026-12-06T13:00:00-03:00",
         "p10": 0.0,
         "p50": 0.07,
-        "p90": 0.9,
-        "media": 0.28
+        "p90": 1.2,
+        "media": 0.41
       },
       {
         "time": "2026-12-06T14:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.07,
-        "p90": 1.34,
-        "media": 0.4
+        "p50": 0.23,
+        "p90": 1.77,
+        "media": 0.53
       },
       {
         "time": "2026-12-06T15:00:00-03:00",
         "p10": 0.0,
-        "p50": 0.07,
-        "p90": 1.18,
-        "media": 0.32
+        "p50": 0.2,
+        "p90": 1.6,
+        "media": 0.45
       },
       {
         "time": "2026-12-06T16:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.5,
-        "media": 0.22
+        "p90": 0.63,
+        "media": 0.25
       },
       {
         "time": "2026-12-06T17:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.42,
-        "media": 0.2
+        "p90": 0.63,
+        "media": 0.22
       },
       {
         "time": "2026-12-06T18:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.33,
-        "media": 0.15
+        "p90": 0.5,
+        "media": 0.17
       },
       {
         "time": "2026-12-06T19:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.12,
-        "media": 0.06
+        "p90": 0.1,
+        "media": 0.05
       },
       {
         "time": "2026-12-06T20:00:00-03:00",
@@ -433,62 +363,62 @@
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.0,
-        "media": 0.0
+        "media": 0.01
       },
       {
         "time": "2026-12-07T05:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.0,
-        "media": 0.0
+        "media": 0.01
       },
       {
         "time": "2026-12-07T06:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.0,
-        "media": 0.0
+        "media": 0.01
       },
       {
         "time": "2026-12-07T07:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
+        "p90": 0.03,
+        "media": 0.01
       },
       {
         "time": "2026-12-07T08:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
+        "p90": 0.03,
+        "media": 0.01
       },
       {
         "time": "2026-12-07T09:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.0,
-        "media": 0.0
+        "p90": 0.03,
+        "media": 0.01
       },
       {
         "time": "2026-12-07T10:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.09,
+        "p90": 0.1,
         "media": 0.02
       },
       {
         "time": "2026-12-07T11:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.09,
+        "p90": 0.1,
         "media": 0.02
       },
       {
         "time": "2026-12-07T12:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.09,
+        "p90": 0.1,
         "media": 0.02
       },
       {
@@ -496,41 +426,41 @@
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.1,
-        "media": 0.04
+        "media": 0.01
       },
       {
         "time": "2026-12-07T14:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.1,
-        "media": 0.04
+        "media": 0.01
       },
       {
         "time": "2026-12-07T15:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
         "p90": 0.1,
-        "media": 0.04
+        "media": 0.01
       },
       {
         "time": "2026-12-07T16:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.03,
+        "p90": 0.0,
         "media": 0.03
       },
       {
         "time": "2026-12-07T17:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.03,
+        "p90": 0.0,
         "media": 0.03
       },
       {
         "time": "2026-12-07T18:00:00-03:00",
         "p10": 0.0,
         "p50": 0.0,
-        "p90": 0.03,
+        "p90": 0.0,
         "media": 0.03
       },
       {
@@ -588,12 +518,82 @@
         "p50": 0.0,
         "p90": 0.0,
         "media": 0.0
+      },
+      {
+        "time": "2026-12-08T03:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.0
+      },
+      {
+        "time": "2026-12-08T04:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T05:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T06:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T07:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T08:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T09:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.0,
+        "media": 0.01
+      },
+      {
+        "time": "2026-12-08T10:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.83,
+        "media": 0.36
+      },
+      {
+        "time": "2026-12-08T11:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.83,
+        "media": 0.36
+      },
+      {
+        "time": "2026-12-08T12:00:00-03:00",
+        "p10": 0.0,
+        "p50": 0.0,
+        "p90": 0.83,
+        "media": 0.36
       }
     ],
     "metodo": "mediana de los picos de cada escenario",
     "alcance": "Una celda para Posadas; no distingue lluvia entre barrios",
     "acumulados": "Máximo móvil de 24/48 h dentro de las próximas 72 h",
-    "generated_at": "2026-12-05T05:56:52+00:00",
+    "generated_at": "2026-12-05T15:12:37+00:00",
     "umbrales": {
       "atencion": {
         "mm_1h": 20,
@@ -636,15 +636,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 5.32,
+      "score_anegamiento": 5.26,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 77.45159016461417,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 54.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "san_lucas",
@@ -664,15 +664,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 4.46,
+      "score_anegamiento": 4.41,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 99.61528743997911,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "porvenir_2",
@@ -692,15 +692,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 3
       },
-      "score_anegamiento": 3.9,
+      "score_anegamiento": 3.86,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 62.7935250536633,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 49.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "23_de_septiembre",
@@ -720,15 +720,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 3.75,
+      "score_anegamiento": 3.71,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 62.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "norte",
@@ -748,15 +748,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 3.59,
+      "score_anegamiento": 3.55,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 22.32512446776555,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 36.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_villa_urquiza_sureste",
@@ -776,43 +776,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 3.47,
+      "score_anegamiento": 3.43,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 75.05959659775424,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 54.3,
-      "generated_at": "2026-12-05T05:56:52+00:00"
-    },
-    {
-      "poligono_id": "monsenor_kemerer",
-      "nombre": "Monseñor Kemerer",
-      "edificios_total": 2334,
-      "viviendas_muy_expuestas": 0,
-      "viviendas_expuestas": 582,
-      "pct_viviendas_expuestas": 24.94,
-      "edificios_a_verificar": 0,
-      "poblacion_expuesta_estimada": 695,
-      "poblacion_expuesta_min": 556,
-      "poblacion_expuesta_max": 834,
-      "estado": "calculado",
-      "cobertura_worldpop": "completa",
-      "diagnostico_alturas": {
-        "sin_altura_terreno": 0,
-        "sin_altura_drenaje": 0,
-        "borde_muestreo_resuelto": 1
-      },
-      "score_anegamiento": 3.46,
-      "nivel": "sin_umbral",
-      "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
-      "pct_impermeable": 95.7151603778836,
-      "riesgo_inundacion_base": null,
-      "anegamiento_v1": 60.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "nemesio_parma",
@@ -832,15 +804,43 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 3.46,
+      "score_anegamiento": 3.43,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 6.22146711272485,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 30.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
+    },
+    {
+      "poligono_id": "monsenor_kemerer",
+      "nombre": "Monseñor Kemerer",
+      "edificios_total": 2334,
+      "viviendas_muy_expuestas": 0,
+      "viviendas_expuestas": 582,
+      "pct_viviendas_expuestas": 24.94,
+      "edificios_a_verificar": 0,
+      "poblacion_expuesta_estimada": 695,
+      "poblacion_expuesta_min": 556,
+      "poblacion_expuesta_max": 834,
+      "estado": "calculado",
+      "cobertura_worldpop": "completa",
+      "diagnostico_alturas": {
+        "sin_altura_terreno": 0,
+        "sin_altura_drenaje": 0,
+        "borde_muestreo_resuelto": 1
+      },
+      "score_anegamiento": 3.42,
+      "nivel": "sin_umbral",
+      "categoria": "bajo",
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
+      "pct_impermeable": 95.7151603778836,
+      "riesgo_inundacion_base": null,
+      "anegamiento_v1": 60.6,
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "cit_riberas_del_parana",
@@ -860,15 +860,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 9
       },
-      "score_anegamiento": 3.38,
+      "score_anegamiento": 3.34,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 80.50184216173832,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 56.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "horacio_quiroga",
@@ -888,15 +888,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 3.28,
+      "score_anegamiento": 3.25,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 74.00423031896521,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 53.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_bonita",
@@ -916,15 +916,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 3
       },
-      "score_anegamiento": 3.24,
+      "score_anegamiento": 3.21,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 84.27326348633301,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 56.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_itaembe_mini_este",
@@ -944,15 +944,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 7
       },
-      "score_anegamiento": 3.16,
+      "score_anegamiento": 3.13,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 72.15779492263273,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 53.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "los_patitos",
@@ -972,15 +972,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 3.08,
+      "score_anegamiento": 3.05,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 12.766046102958487,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": null,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "malvinas",
@@ -1000,15 +1000,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 3.05,
+      "score_anegamiento": 3.01,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 31.032366979313636,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 38.3,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "aguas_corrientes",
@@ -1028,15 +1028,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 3.03,
+      "score_anegamiento": 3.0,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 95.82842241820396,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 60.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "puerto_canela",
@@ -1056,15 +1056,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 20
       },
-      "score_anegamiento": 3.01,
+      "score_anegamiento": 2.98,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 26.01958518888326,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 37.3,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "fatima_sur",
@@ -1084,15 +1084,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 3.01,
+      "score_anegamiento": 2.98,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 62.78717264924033,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 49.8,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "nu_pora",
@@ -1112,15 +1112,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 4
       },
-      "score_anegamiento": 2.97,
+      "score_anegamiento": 2.94,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 98.35074638369846,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "chacra_32",
@@ -1140,15 +1140,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 19
       },
-      "score_anegamiento": 2.91,
+      "score_anegamiento": 2.88,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 98.26786526102302,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "el_laurel",
@@ -1168,15 +1168,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.9,
+      "score_anegamiento": 2.87,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 31.882845433084,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 41.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "el_palomar",
@@ -1196,15 +1196,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 3
       },
-      "score_anegamiento": 2.89,
+      "score_anegamiento": 2.86,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 62.1,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "cit_riberas_del_parana_oeste",
@@ -1224,15 +1224,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 15
       },
-      "score_anegamiento": 2.88,
+      "score_anegamiento": 2.85,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 79.47661777269272,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 55.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_mola",
@@ -1252,15 +1252,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.85,
+      "score_anegamiento": 2.82,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 65.06414166984504,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 52.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_urquiza",
@@ -1280,15 +1280,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.8,
+      "score_anegamiento": 2.77,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 97.3201941502867,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 60.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_villa_urquiza",
@@ -1308,15 +1308,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.79,
+      "score_anegamiento": 2.76,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 91.53021879017892,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 59.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_miguel_lanus_sur",
@@ -1336,15 +1336,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 4
       },
-      "score_anegamiento": 2.78,
+      "score_anegamiento": 2.75,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 26.009807058595673,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 36.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "don_santiago",
@@ -1364,15 +1364,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.78,
+      "score_anegamiento": 2.75,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 97.980917161005,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "itaembe_pora",
@@ -1392,15 +1392,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 14
       },
-      "score_anegamiento": 2.74,
+      "score_anegamiento": 2.71,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 78.12166110468362,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 55.1,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "lomas_de_garupa",
@@ -1420,15 +1420,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.63,
+      "score_anegamiento": 2.6,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 71.47816053170375,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 52.5,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_santa_rita",
@@ -1448,15 +1448,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 11
       },
-      "score_anegamiento": 2.58,
+      "score_anegamiento": 2.55,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 84.4411702939814,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 57.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "a4_nueva_esperanza",
@@ -1476,15 +1476,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.58,
+      "score_anegamiento": 2.55,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 97.35023237498905,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 60.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "itaembe_guazu",
@@ -1504,15 +1504,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 8
       },
-      "score_anegamiento": 2.54,
+      "score_anegamiento": 2.52,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 65.74501684969029,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 50.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_santa_rita_suroeste",
@@ -1532,15 +1532,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 6
       },
-      "score_anegamiento": 2.43,
+      "score_anegamiento": 2.4,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 94.09203865112094,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 60.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "miguel_lanus",
@@ -1560,43 +1560,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 4
       },
-      "score_anegamiento": 2.42,
+      "score_anegamiento": 2.4,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 89.76267293413824,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 58.8,
-      "generated_at": "2026-12-05T05:56:52+00:00"
-    },
-    {
-      "poligono_id": "complejo_habitacional_virgen_de_fatima",
-      "nombre": "Complejo Habitacional Vírgen de Fátima",
-      "edificios_total": 1014,
-      "viviendas_muy_expuestas": 0,
-      "viviendas_expuestas": 73,
-      "pct_viviendas_expuestas": 7.2,
-      "edificios_a_verificar": 0,
-      "poblacion_expuesta_estimada": 167,
-      "poblacion_expuesta_min": 134,
-      "poblacion_expuesta_max": 200,
-      "estado": "calculado",
-      "cobertura_worldpop": "completa",
-      "diagnostico_alturas": {
-        "sin_altura_terreno": 0,
-        "sin_altura_drenaje": 0,
-        "borde_muestreo_resuelto": 0
-      },
-      "score_anegamiento": 2.41,
-      "nivel": "sin_umbral",
-      "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
-      "pct_impermeable": 98.6610928335255,
-      "riesgo_inundacion_base": null,
-      "anegamiento_v1": 61.1,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "san_isidro",
@@ -1616,15 +1588,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 2.41,
+      "score_anegamiento": 2.39,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 96.42916978532098,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 60.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_miguel_lanus",
@@ -1644,15 +1616,43 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.4,
+      "score_anegamiento": 2.38,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 30.75405417538452,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 38.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
+    },
+    {
+      "poligono_id": "complejo_habitacional_virgen_de_fatima",
+      "nombre": "Complejo Habitacional Vírgen de Fátima",
+      "edificios_total": 1014,
+      "viviendas_muy_expuestas": 0,
+      "viviendas_expuestas": 73,
+      "pct_viviendas_expuestas": 7.2,
+      "edificios_a_verificar": 0,
+      "poblacion_expuesta_estimada": 167,
+      "poblacion_expuesta_min": 134,
+      "poblacion_expuesta_max": 200,
+      "estado": "calculado",
+      "cobertura_worldpop": "completa",
+      "diagnostico_alturas": {
+        "sin_altura_terreno": 0,
+        "sin_altura_drenaje": 0,
+        "borde_muestreo_resuelto": 0
+      },
+      "score_anegamiento": 2.38,
+      "nivel": "sin_umbral",
+      "categoria": "bajo",
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
+      "pct_impermeable": 98.6610928335255,
+      "riesgo_inundacion_base": null,
+      "anegamiento_v1": 61.1,
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_dolores",
@@ -1672,71 +1672,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 3
       },
-      "score_anegamiento": 2.37,
+      "score_anegamiento": 2.35,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 88.32172967879673,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 58.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
-    },
-    {
-      "poligono_id": "itaembe_mini",
-      "nombre": "Itaembé Miní",
-      "edificios_total": 2071,
-      "viviendas_muy_expuestas": 0,
-      "viviendas_expuestas": 122,
-      "pct_viviendas_expuestas": 5.89,
-      "edificios_a_verificar": 0,
-      "poblacion_expuesta_estimada": 216,
-      "poblacion_expuesta_min": 173,
-      "poblacion_expuesta_max": 259,
-      "estado": "calculado",
-      "cobertura_worldpop": "completa",
-      "diagnostico_alturas": {
-        "sin_altura_terreno": 0,
-        "sin_altura_drenaje": 0,
-        "borde_muestreo_resuelto": 3
-      },
-      "score_anegamiento": 2.33,
-      "nivel": "sin_umbral",
-      "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
-      "pct_impermeable": 74.32183361733998,
-      "riesgo_inundacion_base": null,
-      "anegamiento_v1": 53.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
-    },
-    {
-      "poligono_id": "bajada_vieja",
-      "nombre": "Bajada Vieja",
-      "edificios_total": 680,
-      "viviendas_muy_expuestas": 0,
-      "viviendas_expuestas": 40,
-      "pct_viviendas_expuestas": 5.88,
-      "edificios_a_verificar": 0,
-      "poblacion_expuesta_estimada": null,
-      "poblacion_expuesta_min": null,
-      "poblacion_expuesta_max": null,
-      "estado": "calculado",
-      "cobertura_worldpop": "nodata_en_poligono",
-      "diagnostico_alturas": {
-        "sin_altura_terreno": 0,
-        "sin_altura_drenaje": 0,
-        "borde_muestreo_resuelto": 0
-      },
-      "score_anegamiento": 2.33,
-      "nivel": "sin_umbral",
-      "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
-      "pct_impermeable": 85.4261636147798,
-      "riesgo_inundacion_base": null,
-      "anegamiento_v1": 57.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "centro",
@@ -1756,15 +1700,71 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 2.32,
+      "score_anegamiento": 2.3,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
+    },
+    {
+      "poligono_id": "itaembe_mini",
+      "nombre": "Itaembé Miní",
+      "edificios_total": 2071,
+      "viviendas_muy_expuestas": 0,
+      "viviendas_expuestas": 122,
+      "pct_viviendas_expuestas": 5.89,
+      "edificios_a_verificar": 0,
+      "poblacion_expuesta_estimada": 216,
+      "poblacion_expuesta_min": 173,
+      "poblacion_expuesta_max": 259,
+      "estado": "calculado",
+      "cobertura_worldpop": "completa",
+      "diagnostico_alturas": {
+        "sin_altura_terreno": 0,
+        "sin_altura_drenaje": 0,
+        "borde_muestreo_resuelto": 3
+      },
+      "score_anegamiento": 2.3,
+      "nivel": "sin_umbral",
+      "categoria": "bajo",
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
+      "pct_impermeable": 74.32183361733998,
+      "riesgo_inundacion_base": null,
+      "anegamiento_v1": 53.7,
+      "generated_at": "2026-12-05T15:12:37+00:00"
+    },
+    {
+      "poligono_id": "bajada_vieja",
+      "nombre": "Bajada Vieja",
+      "edificios_total": 680,
+      "viviendas_muy_expuestas": 0,
+      "viviendas_expuestas": 40,
+      "pct_viviendas_expuestas": 5.88,
+      "edificios_a_verificar": 0,
+      "poblacion_expuesta_estimada": null,
+      "poblacion_expuesta_min": null,
+      "poblacion_expuesta_max": null,
+      "estado": "calculado",
+      "cobertura_worldpop": "nodata_en_poligono",
+      "diagnostico_alturas": {
+        "sin_altura_terreno": 0,
+        "sin_altura_drenaje": 0,
+        "borde_muestreo_resuelto": 0
+      },
+      "score_anegamiento": 2.3,
+      "nivel": "sin_umbral",
+      "categoria": "bajo",
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
+      "pct_impermeable": 85.4261636147798,
+      "riesgo_inundacion_base": null,
+      "anegamiento_v1": 57.7,
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "las_dolores",
@@ -1784,15 +1784,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.18,
+      "score_anegamiento": 2.15,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 60.14942708237838,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 50.1,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_cabello",
@@ -1812,15 +1812,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 4
       },
-      "score_anegamiento": 2.17,
+      "score_anegamiento": 2.14,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 79.15340564036617,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 55.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "luis_piedrabuena",
@@ -1840,15 +1840,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 2.15,
+      "score_anegamiento": 2.13,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 70.3052364702899,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 53.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "el_brete",
@@ -1868,15 +1868,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.12,
+      "score_anegamiento": 2.1,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 93.10954009250769,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 59.3,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "el_portal",
@@ -1896,15 +1896,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.12,
+      "score_anegamiento": 2.09,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 76.20793037951117,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 53.9,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "fatima",
@@ -1924,15 +1924,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.11,
+      "score_anegamiento": 2.09,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 60.423343074769086,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 49.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "santa_helena",
@@ -1952,15 +1952,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.03,
+      "score_anegamiento": 2.01,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 82.5536374014692,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 56.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "federal",
@@ -1980,15 +1980,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.03,
+      "score_anegamiento": 2.01,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 3.40395099037746,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 29.5,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "san_martin_sureste",
@@ -2008,15 +2008,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.01,
+      "score_anegamiento": 1.99,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 86.19481275575879,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 57.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "rocamora",
@@ -2036,15 +2036,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 2.01,
+      "score_anegamiento": 1.99,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.8,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "complejo_gervasio_artigas",
@@ -2064,15 +2064,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 2.01,
+      "score_anegamiento": 1.99,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 17.85428316510497,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 33.6,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "yacyreta",
@@ -2092,15 +2092,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.0,
+      "score_anegamiento": 1.98,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 99.80365142352716,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.8,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "dm_itaembe_mini_este_suroeste",
@@ -2120,15 +2120,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 1
       },
-      "score_anegamiento": 2.0,
+      "score_anegamiento": 1.97,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 46.37297360713235,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 44.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "villa_sarita",
@@ -2148,15 +2148,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.99,
+      "score_anegamiento": 1.97,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 99.82169668476608,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.7,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "santa_rita",
@@ -2176,15 +2176,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 5
       },
-      "score_anegamiento": 1.99,
+      "score_anegamiento": 1.97,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 99.99782724099539,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "a_3_2_sector_b",
@@ -2204,15 +2204,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 62.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "colonia_laosiana",
@@ -2232,15 +2232,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 5.34280663916383,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 29.1,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "san_jorge",
@@ -2260,15 +2260,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 2
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 87.85172689055676,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 58.2,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "alta_gracia",
@@ -2288,15 +2288,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 99.2460024253363,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 61.4,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "san_martin",
@@ -2316,15 +2316,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 100.0,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 62.0,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "cima_del_sol",
@@ -2344,15 +2344,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 41.47294626486196,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": 42.5,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     },
     {
       "poligono_id": "la_eugenia",
@@ -2372,15 +2372,15 @@
         "sin_altura_drenaje": 0,
         "borde_muestreo_resuelto": 0
       },
-      "score_anegamiento": 1.98,
+      "score_anegamiento": 1.96,
       "nivel": "sin_umbral",
       "categoria": "bajo",
-      "lluvia_max_1h": 2.1,
-      "lluvia_48h_proj_mm": 9.87,
+      "lluvia_max_1h": 1.9,
+      "lluvia_48h_proj_mm": 9.99,
       "pct_impermeable": 23.678494347328318,
       "riesgo_inundacion_base": null,
       "anegamiento_v1": null,
-      "generated_at": "2026-12-05T05:56:52+00:00"
+      "generated_at": "2026-12-05T15:12:37+00:00"
     }
   ],
   "exposicion_generated_at": "2026-10-14T13:36:57.189828+00:00",
@@ -2393,63 +2393,13 @@
     "wrf_radio_celdas": 3
   },
   "wrf_smn": {
-    "generated_at": "2026-12-05T05:57:05+00:00",
+    "generated_at": "2026-12-05T15:12:50+00:00",
     "fuente": "SMN, modelo WRF determinístico 4 km (datos abiertos en AWS)",
     "fuente_url": "https://registry.opendata.aws/smn-ar-wrf-dataset/",
     "radio_km": 12,
     "estado": "disponible",
-    "corrida": "2026-12-05T00:00:00+00:00",
+    "corrida": "2026-12-05T12:00:00+00:00",
     "horas": [
-      {
-        "time": "2026-12-05T03:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T04:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T05:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T06:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T07:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T08:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T09:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T10:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T11:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
-      {
-        "time": "2026-12-05T12:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
-      },
       {
         "time": "2026-12-05T13:00:00-03:00",
         "centro": 0.0,
@@ -2458,52 +2408,52 @@
       {
         "time": "2026-12-05T14:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 3.3
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-05T15:00:00-03:00",
-        "centro": 1.2,
-        "max_zona": 2.9
+        "centro": 0.0,
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-05T16:00:00-03:00",
-        "centro": 1.0,
-        "max_zona": 8.6
+        "centro": 0.0,
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-05T17:00:00-03:00",
-        "centro": 0.1,
-        "max_zona": 5.9
+        "centro": 0.0,
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-05T18:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 6.6
+        "max_zona": 0.1
       },
       {
         "time": "2026-12-05T19:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.2
+        "max_zona": 0.3
       },
       {
         "time": "2026-12-05T20:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.4
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-05T21:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
+        "centro": 0.1,
+        "max_zona": 16.8
       },
       {
         "time": "2026-12-05T22:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.0
+        "centro": 0.7,
+        "max_zona": 3.8
       },
       {
         "time": "2026-12-05T23:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.0
+        "max_zona": 0.6
       },
       {
         "time": "2026-12-06T00:00:00-03:00",
@@ -2573,47 +2523,47 @@
       {
         "time": "2026-12-06T13:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.8
-      },
-      {
-        "time": "2026-12-06T14:00:00-03:00",
-        "centro": 0.0,
         "max_zona": 0.1
       },
       {
+        "time": "2026-12-06T14:00:00-03:00",
+        "centro": 0.1,
+        "max_zona": 1.1
+      },
+      {
         "time": "2026-12-06T15:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 1.8
+        "centro": 1.5,
+        "max_zona": 3.2
       },
       {
         "time": "2026-12-06T16:00:00-03:00",
-        "centro": 0.1,
-        "max_zona": 3.0
+        "centro": 0.2,
+        "max_zona": 3.8
       },
       {
         "time": "2026-12-06T17:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.4
+        "centro": 0.4,
+        "max_zona": 2.3
       },
       {
         "time": "2026-12-06T18:00:00-03:00",
-        "centro": 0.1,
-        "max_zona": 14.1
+        "centro": 0.0,
+        "max_zona": 13.6
       },
       {
         "time": "2026-12-06T19:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 5.9
+        "max_zona": 3.7
       },
       {
         "time": "2026-12-06T20:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 1.6
+        "max_zona": 1.4
       },
       {
         "time": "2026-12-06T21:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 1.9
+        "max_zona": 0.9
       },
       {
         "time": "2026-12-06T22:00:00-03:00",
@@ -2673,57 +2623,57 @@
       {
         "time": "2026-12-07T09:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.2
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-07T10:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 8.8
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-07T11:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 12.1
+        "max_zona": 0.3
       },
       {
         "time": "2026-12-07T12:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 2.5
+        "max_zona": 1.0
       },
       {
         "time": "2026-12-07T13:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 12.5
+        "max_zona": 0.9
       },
       {
         "time": "2026-12-07T14:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 1.7
+        "max_zona": 0.3
       },
       {
         "time": "2026-12-07T15:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 3.4
+        "centro": 1.7,
+        "max_zona": 2.5
       },
       {
         "time": "2026-12-07T16:00:00-03:00",
-        "centro": 0.0,
-        "max_zona": 0.6
+        "centro": 0.1,
+        "max_zona": 1.9
       },
       {
         "time": "2026-12-07T17:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.4
+        "max_zona": 0.3
       },
       {
         "time": "2026-12-07T18:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 0.8
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-07T19:00:00-03:00",
         "centro": 0.0,
-        "max_zona": 1.3
+        "max_zona": 0.0
       },
       {
         "time": "2026-12-07T20:00:00-03:00",
@@ -2734,31 +2684,97 @@
         "time": "2026-12-07T21:00:00-03:00",
         "centro": 0.0,
         "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-07T22:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-07T23:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T00:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T01:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T02:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T03:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T04:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T05:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T06:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T07:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T08:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
+      },
+      {
+        "time": "2026-12-08T09:00:00-03:00",
+        "centro": 0.0,
+        "max_zona": 0.0
       }
     ],
     "dias": [
       {
         "fecha": "2026-12-05",
-        "horas": 22,
-        "centro": 2.3,
-        "max_zona": 18.6
+        "horas": 12,
+        "centro": 0.8,
+        "max_zona": 20.0
       },
       {
         "fecha": "2026-12-06",
         "horas": 24,
-        "centro": 0.2,
-        "max_zona": 16.6
+        "centro": 2.2,
+        "max_zona": 13.7
       },
       {
         "fecha": "2026-12-07",
-        "horas": 21,
-        "centro": 0.1,
-        "max_zona": 15.3
+        "horas": 24,
+        "centro": 1.8,
+        "max_zona": 2.7
+      },
+      {
+        "fecha": "2026-12-08",
+        "horas": 9,
+        "centro": 0.0,
+        "max_zona": 0.1
       }
     ],
-    "max_1h_centro": 1.2,
-    "max_1h_zona": 14.1,
-    "max_24h_centro": 2.3,
+    "max_1h_centro": 1.7,
+    "max_1h_zona": 16.8,
+    "max_24h_centro": 3.0,
     "punto": [
       -27.38409423828125,
       -55.908599853515625
