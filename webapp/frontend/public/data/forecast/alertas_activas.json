@@ -1,7 +1,35 @@
 {
-  "generated_at": "2026-12-02T02:42:21+00:00",
+  "generated_at": "2026-12-17T21:47:02+00:00",
   "script_version": "0.1.0",
-  "n_alertas": 0,
+  "n_alertas": 1,
   "ventana_dias": 14,
-  "alertas": []
+  "alertas": [
+    {
+      "tipo": "calor_extremo",
+      "severidad": "roja",
+      "fecha_inicio": "2026-12-24",
+      "fecha_fin": "2026-12-25",
+      "n_dias": 2,
+      "n_barrios_afectados": 6,
+      "barrios_afectados": [
+        "23_de_septiembre",
+        "a4_nueva_esperanza",
+        "chacra_32",
+        "complejo_habitacional_virgen_de_fatima",
+        "el_palomar",
+        "san_isidro"
+      ],
+      "barrios_afectados_nombres": [
+        "23 de Septiembre",
+        "A4 - Nueva Esperanza",
+        "Chacra 32",
+        "Complejo Habitacional Vírgen de Fátima",
+        "El Palomar",
+        "San Isidro"
+      ],
+      "barrios_prioritarios": [],
+      "barrios_prioritarios_nombres": [],
+      "descripcion": "Calor extremo: temperatura máxima por encima de 38 °C durante al menos 2 días consecutivos. Riesgo de golpe de calor."
+    }
+  ]
 }
