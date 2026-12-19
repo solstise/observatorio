@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:48:53+00:00",
+  "generated_at": "2026-12-19T11:29:09+00:00",
   "script_version": "0.1.0",
   "n_alertas": 1,
   "ventana_dias": 14,
@@ -8,20 +8,14 @@
       "tipo": "calor_extremo",
       "severidad": "roja",
       "fecha_inicio": "2026-12-22",
-      "fecha_fin": "2026-12-23",
-      "n_dias": 2,
-      "n_barrios_afectados": 4,
+      "fecha_fin": "2026-12-24",
+      "n_dias": 3,
+      "n_barrios_afectados": 1,
       "barrios_afectados": [
-        "23_de_septiembre",
-        "a4_nueva_esperanza",
-        "chacra_32",
-        "san_isidro"
+        "a4_nueva_esperanza"
       ],
       "barrios_afectados_nombres": [
-        "23 de Septiembre",
-        "A4 - Nueva Esperanza",
-        "Chacra 32",
-        "San Isidro"
+        "A4 - Nueva Esperanza"
       ],
       "barrios_prioritarios": [],
       "barrios_prioritarios_nombres": [],
