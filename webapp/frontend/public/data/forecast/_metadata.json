@@ -1,6 +1,6 @@
 {
   "script_version": "0.1.0",
-  "generated_at": "2026-12-30T04:52:56+00:00",
+  "generated_at": "2026-12-30T13:39:20+00:00",
   "modelos": [
     "ecmwf_ifs04",
     "gfs_seamless",
