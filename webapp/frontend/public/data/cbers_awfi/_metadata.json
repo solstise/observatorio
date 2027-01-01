@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-01T23:19:59",
+  "generated_at": "2027-01-01T13:37:10",
   "sensor": "CBERS-4 AWFI 64 m + Sentinel-2 SR",
   "rango": [
-    "2026-11-01",
-    "2026-12-01"
+    "2026-12-01",
+    "2027-01-01"
   ],
-  "n_meses": 108,
-  "total_obs_s2": 1200,
-  "total_obs_awfi": 342,
-  "total_obs_total": 1420,
-  "cobertura_pct_s2_solo": 98.1,
+  "n_meses": 109,
+  "total_obs_s2": 1213,
+  "total_obs_awfi": 345,
+  "total_obs_total": 1434,
+  "cobertura_pct_s2_solo": 98.2,
   "cobertura_pct_con_awfi": 99.1,
-  "mejora_absoluta_pct": 1.0,
+  "mejora_absoluta_pct": 0.9,
   "fuente_s2": "Earth Engine COPERNICUS/S2_SR_HARMONIZED",
   "fuente_awfi": "AWS s3://brazil-eosats/CBERS4/AWFI/",
   "version_script": "0.1.0",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:18:41",
+  "generated_at": "2027-01-01T13:37:05",
   "sensor": "CBERS-4A WPM",
   "resolucion_pan_m": 2,
   "resolucion_ms_m": 8,
@@ -26,7 +26,7 @@
       11738
     ],
     "resolucion_m": 2,
-    "elapsed_s": 25.068869829177856
+    "elapsed_s": 19.2799711227417
   },
-  "recortes_actualizados_en": "2026-12-01T23:19:54"
+  "recortes_actualizados_en": "2027-01-01T13:37:05"
 }
