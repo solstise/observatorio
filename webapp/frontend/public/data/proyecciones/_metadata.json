@@ -1,6 +1,6 @@
 {
   "script_version": "0.1.0",
-  "generated_at": "2026-05-05T23:23:38",
+  "generated_at": "2027-01-01T12:43:20",
   "parametros": {
     "metricas": [
       "viviendas",
@@ -15,16 +15,16 @@
     ],
     "poligono_filtro": null
   },
-  "n_filas_total": 573,
-  "n_poligonos_unicos": 65,
+  "n_filas_total": 570,
+  "n_poligonos_unicos": 64,
   "distribucion_modelo": {
-    "lineal": 570,
+    "lineal": 567,
     "exp": 3
   },
   "distribucion_confianza": {
-    "alta": 465,
+    "alta": 456,
     "media": 78,
-    "baja": 30
+    "baja": 36
   },
   "umbrales_confianza": {
     "alta_min_r2": 0.85,
