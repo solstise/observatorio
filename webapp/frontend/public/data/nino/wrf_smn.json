@@ -1,56 +1,11 @@
 {
-  "generated_at": "2027-01-02T04:47:48+00:00",
+  "generated_at": "2027-01-02T13:00:29+00:00",
   "fuente": "SMN, modelo WRF determinístico 4 km (datos abiertos en AWS)",
   "fuente_url": "https://registry.opendata.aws/smn-ar-wrf-dataset/",
   "radio_km": 12,
   "estado": "disponible",
-  "corrida": "2027-01-02T00:00:00+00:00",
+  "corrida": "2027-01-02T06:00:00+00:00",
   "horas": [
-    {
-      "time": "2027-01-02T02:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T03:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T04:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T05:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T06:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T07:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T08:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.1
-    },
-    {
-      "time": "2027-01-02T09:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
-    {
-      "time": "2027-01-02T10:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.0
-    },
     {
       "time": "2027-01-02T11:00:00-03:00",
       "centro": 0.0,
@@ -68,23 +23,23 @@
     },
     {
       "time": "2027-01-02T14:00:00-03:00",
-      "centro": 0.1,
-      "max_zona": 0.1
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-02T15:00:00-03:00",
-      "centro": 0.3,
-      "max_zona": 0.3
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-02T16:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.1
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-02T17:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.4
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-02T18:00:00-03:00",
@@ -189,12 +144,12 @@
     {
       "time": "2027-01-03T14:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.1
     },
     {
       "time": "2027-01-03T15:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.2
+      "max_zona": 2.4
     },
     {
       "time": "2027-01-03T16:00:00-03:00",
@@ -203,28 +158,28 @@
     },
     {
       "time": "2027-01-03T17:00:00-03:00",
-      "centro": 0.1,
-      "max_zona": 2.6
+      "centro": 0.0,
+      "max_zona": 3.7
     },
     {
       "time": "2027-01-03T18:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.9
+      "max_zona": 12.6
     },
     {
       "time": "2027-01-03T19:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 2.2
     },
     {
       "time": "2027-01-03T20:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.6
+      "max_zona": 0.5
     },
     {
       "time": "2027-01-03T21:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.4
     },
     {
       "time": "2027-01-03T22:00:00-03:00",
@@ -309,32 +264,32 @@
     {
       "time": "2027-01-04T14:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 3.0
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-04T15:00:00-03:00",
-      "centro": 5.0,
-      "max_zona": 16.0
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-04T16:00:00-03:00",
-      "centro": 0.1,
-      "max_zona": 4.0
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "time": "2027-01-04T17:00:00-03:00",
-      "centro": 1.0,
-      "max_zona": 6.9
+      "centro": 22.9,
+      "max_zona": 37.8
     },
     {
       "time": "2027-01-04T18:00:00-03:00",
-      "centro": 0.0,
-      "max_zona": 0.2
+      "centro": 4.0,
+      "max_zona": 42.2
     },
     {
       "time": "2027-01-04T19:00:00-03:00",
       "centro": 0.0,
-      "max_zona": 0.0
+      "max_zona": 0.1
     },
     {
       "time": "2027-01-04T20:00:00-03:00",
@@ -345,31 +300,67 @@
       "time": "2027-01-04T21:00:00-03:00",
       "centro": 0.0,
       "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-04T22:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-04T23:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-05T00:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-05T01:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-05T02:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
+    },
+    {
+      "time": "2027-01-05T03:00:00-03:00",
+      "centro": 0.0,
+      "max_zona": 0.0
     }
   ],
   "dias": [
     {
       "fecha": "2027-01-02",
-      "horas": 23,
-      "centro": 0.5,
-      "max_zona": 0.9
+      "horas": 14,
+      "centro": 0.0,
+      "max_zona": 0.0
     },
     {
       "fecha": "2027-01-03",
       "horas": 24,
       "centro": 0.1,
-      "max_zona": 8.7
+      "max_zona": 21.7
     },
     {
       "fecha": "2027-01-04",
-      "horas": 21,
-      "centro": 6.2,
-      "max_zona": 23.5
+      "horas": 24,
+      "centro": 26.9,
+      "max_zona": 60.6
+    },
+    {
+      "fecha": "2027-01-05",
+      "horas": 3,
+      "centro": 0.0,
+      "max_zona": 0.0
     }
   ],
-  "max_1h_centro": 5.0,
-  "max_1h_zona": 16.0,
-  "max_24h_centro": 6.1,
+  "max_1h_centro": 22.9,
+  "max_1h_zona": 42.2,
+  "max_24h_centro": 26.9,
   "punto": [
     -27.38409423828125,
     -55.908599853515625
